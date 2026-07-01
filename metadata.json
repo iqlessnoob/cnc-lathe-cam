@@ -1,0 +1,6 @@
+{
+  "name": "CNC Lathe CAM",
+  "description": "A 2-axis CNC Lathe CAM Tool with interactive profile drawing, real-time workpiece simulation, and G-code generator with customizable machining parameters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,44 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Symmetrical stepped turned metal shaft (Workpiece) -->
+    <path
+        android:fillColor="#34495E"
+        android:pathData="M 12,28 L 48,28 L 48,38 L 84,38 L 84,70 L 48,70 L 48,80 L 12,80 Z" />
+        
+    <!-- Metallic highlight highlight stripes -->
+    <path
+        android:fillColor="#546E7A"
+        android:pathData="M 12,32 L 48,32 L 48,34 L 12,34 Z" />
+    <path
+        android:fillColor="#546E7A"
+        android:pathData="M 48,42 L 84,42 L 84,44 L 48,44 Z" />
+        
+    <!-- Spindle Spindle Chuck base on the left -->
+    <path
+        android:fillColor="#2C3E50"
+        android:pathData="M 6,20 L 12,20 L 12,88 L 6,88 Z" />
+
+    <!-- Tool Shank / Holder (Dark Grey) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M 58,48 L 74,32 L 94,52 L 78,68 Z" />
+
+    <!-- Indexable Carbide Cutting Insert (Amber) -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M 48,38 L 64,22 L 74,32 L 58,48 Z" />
+
+    <!-- Sharp insert tip reflection (Light gold) -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M 48,38 L 56,30 L 58,40 Z" />
+
+    <!-- Active cutting point visual glow (Red) -->
+    <path
+        android:fillColor="#FF1744"
+        android:pathData="M 48,38 A 3,3 0 1,1 42,38 A 3,3 0 1,1 48,38 Z" />
+</vector>
